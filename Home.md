@@ -1,1 +1,3 @@
-Welcome to the Better-BTP-chrome wiki!
+# Yo #
+
+[To Main](https://github.com/sirinoks/Better-BTP-chrome/wiki/Main)
